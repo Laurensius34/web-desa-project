@@ -142,7 +142,7 @@
                         LP
                     </div>
                     <div id="sidebarLogoText" class="opacity-100 sidebar-transition whitespace-nowrap">
-                        <div class="text-sm font-bold tracking-tight text-slate-800">LOREM IPSUM</div>
+                        <div class="text-sm font-bold tracking-tight text-slate-800">Desah Indah</div>
                         <div class="text-[10px] font-medium text-slate-400 uppercase tracking-widest">Admin Panel</div>
                     </div>
                 </div>
